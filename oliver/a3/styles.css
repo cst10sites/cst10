@@ -1,0 +1,23 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: lightgrey;
+    text-align: left;
+    padding: 15px;
+    border: 2px solid black;
+}
+
+td {
+    padding: 15px;
+    border: 2px solid black;
+    vertical-align: top;
+}
+
+body {
+    font-family: Arial;
+    font-size: 20px;
+}
+
