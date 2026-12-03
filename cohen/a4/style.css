@@ -1,0 +1,20 @@
+body {
+	background-color: rgba(30, 30, 30, 1.0);
+	padding: 40px 500px;
+	text-align: center;
+	font-family: Arial;
+	color: lightgray;
+}
+
+a.btn {
+	text-decoration: none;
+	background-color: darkslateblue;
+	border: 2px solid navy;
+	padding: 5px;
+	border-radius: 7px;
+	color: white;
+}
+
+a.btn:hover {
+	color: darkgray;
+}

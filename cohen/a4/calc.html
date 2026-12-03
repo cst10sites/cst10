@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>HTML Assignment 4 App 1</title>
+	<link rel="stylesheet" href="calc.css">
+	<link rel="icon" type="image/x-icon" href="calc.ico">
+</head>
+<body>
+	<div class="body">
+	<h1>Tip Calculator</h1>
+	<form>
+		<label>Origional Value</label>
+		<br>
+		<input type="text" id="subtotal">
+		<!--rest of the input objects belong into one form-->
+		<br>
+		<br>
+		<br>
+
+		<label>How Much Tip?</label>
+	    <br>
+	    <br>
+	    <select id="tipType">
+	        <option value="1">None</option>
+	        <option value="1.1">Fair/Bad</option>
+	        <option value="1.15">Good/Average</option>
+	        <option value="1.2">Excellent</option>
+	        <!-- id in select, value in option-->
+	    </select>
+	    <br>
+	    <br>
+	    <br>
+
+	    <label>Split</label>
+	    <br>
+	    <input type="text" id="split">
+	    <br>
+	    <br>
+	    <br>
+
+	    <input type="button" value="Submit" onclick="calculate()">
+	    <input type="reset">
+
+	    <br>
+	    <br>
+
+	    <div class="result">
+
+	    <p id="firstOutput"></p>
+
+	    </div>
+
+	</form>
+
+	<br>
+
+	<a class="btn" href="reaction.html">Reaction Timer</a>
+
+	<script src="calc.js"></script>
+
+	</div>
+</body>
+</html>
