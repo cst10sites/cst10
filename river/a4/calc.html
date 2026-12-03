@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>HTML Assignment 4 App 1</title>
+	<link rel="stylesheet" href="calc.css">
+	<link rel="icon" type="image/x-icon" href="/favicon-32x32.ico">
+	
+	<!--need to link to calc.css-->
+</head>
+<body> 
+	<h1>Tip Calculator</h1>
+	<form>
+		<input type="text" id="subtotal" oninput= "calculate()" >
+		<p id="firstOutput"></p>
+		<!--rest of the input objects belong into one form-->
+		    <label>Tip amount</label>
+	    <select id="Tipvalue" oninput= "calculate()"><!--no input for dropdown-->
+	        <option value="0">none</option>
+	        <option value="0.1">average</option>
+	        <option value="0.15">good</option>
+	        <option value="0.2">amazing</option>
+	    </select>
+		<p id="secondOutput"></p>
+
+
+
+
+			   <label>split</label>
+	    <select id="split" oninput= "calculate()"><!--no input for dropdown-->
+	        <option value="1">one</option>
+	        <option value="2">two</option>
+	        <option value="3">three</option>
+	        <option value="4">four</option>
+	        <option value="5">five</option>
+	        <option value="6">six</option>
+
+	    </select>
+	     <p id="thirdOutput"><p>
+
+		<!--input type="button" value="Submit" onclick="calculate()"-->
+	</form>
+	<script src="calc.js"></script>
+
+
+	<!--need to move code to calc.js-->
+
+
+</body>
+</html>
+
+
+
