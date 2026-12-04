@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, Helvetica;
+  margin: 0px 100px;
+  text-align: center;
+  background-image: url("background.jpg");
+    background-repeat: no-repeat;
+  background-size: cover; /* stretch to fit */
+  background-attachment: fixed; /* no scroll */
+}
+
+h1 {
+  color: DarkSlateGrey;
+  text-align: center;
+}
+

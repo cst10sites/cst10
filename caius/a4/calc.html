@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>HTML Assignment 4 App 1</title>
+	<!--need to link to calc.css-->
+	<link rel="stylesheet" href="calc.css">
+</head>
+
+
+<body>
+	    <p>
+      <a href="reaction.html">reaction</a>
+    </p>
+
+	<h1>Tip Calculator</h1>
+	<form>
+		<label>Amount:</label><br>
+		<input type="text" id="subtotal">
+		<br>
+		<br>
+		<!--rest of the input objects belong into one form-->
+		<label>Tip</label><br>
+	
+	<select id="tipType"><!--no input for dropdown-->
+	        <option value="1">None: 0%</option>
+	        <option value="1.1">Fair/Bad: 10%</option>
+	        <option value="1.15">Good/Average: 15%</option>
+	        <option value="1.2">Excellent: 20%</option>
+	        <!-- id in select, value in option-->
+	    </select>
+<br>
+<br>
+	<label>Split</label>
+	<br>
+	<input type="text" id="split">
+	<br>
+	<br>
+	    <input type="button" value="Submit" onclick="calculate()"> 
+	    <input type="reset">
+
+	    <p id="firstOutput"></p>
+
+	</form>
+
+
+
+	<script src="calc.js"></script>
+
+</body>
+</html>
+
+

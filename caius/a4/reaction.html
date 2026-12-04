@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>HTML Assignment 4 App 2</title>
+	<link rel="icon" type="image/x-icon" href="banana.ico">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	  <p>
+      <a href="calc.html">calculator</a>
+    </p>
+	<h1>Reaction Timer</h1>
+	<p>Click the button when the screen turns red</p>
+	
+	<button onclick="react()" id="reactBtn">IT'S RED</button>
+	<button onclick="location.reload()" id="resetBtn">Reset</button>
+	
+	<p id="timer">0.000 s</p>
+	<p id="best-time"></p>
+	<p id="output"></p>
+
+	
+	<script src="reaction.js"></script>
+</body>
+</html>
