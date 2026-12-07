@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>HTML Assignment 4 App 1</title>
+	<link rel="icon" href="favicon.ico">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<h1>Tip Calculator</h1>
+	<h3>Subtotal:</h3>
+	<form>
+		<input type="text" id="subtotal" oninput="calculate()">
+		<h4>+GST(5%)</h4>
+		<p>After Tax Total: <span id="firstOutput"></span></p>
+	</form>
+
+	<h3>Tip</h3>
+	<form>
+		<select id="tip">
+			<option value="0">None</option>
+			<option value="0.10">Fair</option>
+			<option value="0.15">Good</option>
+			<option value="0.20">Excelent</option>
+		</select>
+	</form>
+	<p>Total After Tip: <span id="secondOutput"></span></p>
+
+	<h3>Split</h3>
+	<form>
+		<select id="split">
+			<option value="1">1</option>
+			<option value="2">2</option>
+			<option value="3">3</option>
+			<option value="4">4</option>
+			<option value="5">5</option>
+			<option value="6">6</option>
+		</select>
+	</form>
+	<p>After Split: <span id="thirdOutput"></span></p>
+
+	<input type="button" value="Submit" onclick="calculate()">
+	<input type="button" value="Reset" onclick="resetAll()">
+	<p><a href="reaction.html">Go to the Reaction Timer</a></p>
+	<script src="calc.js"></script>
+</body>
+</html>
