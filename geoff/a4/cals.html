@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Assignment 4 App 1</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Tip Calculator</h1>
+  <form>
+    <label for="subtotal">Subtotal ($):</label>
+    <input type="text" id="subtotal">
+
+    <p>Tip:</p>
+    <input type="radio" name="tip" id="tip0" checked>
+    <label for="tip0">None (0%)</label><br>
+    <input type="radio" name="tip" id="tip10">
+    <label for="tip10">Fair/Bad (10%)</label><br>
+    <input type="radio" name="tip" id="tip15">
+    <label for="tip15">Good/Average (15%)</label><br>
+    <input type="radio" name="tip" id="tip20">
+    <label for="tip20">Excellent (20%)</label>
+
+    <p>
+      <label for="split">Split how many ways?</label>
+      <input type="number" id="split" value="1" min="1">
+    </p>
+
+    <input type="button" value="Submit" onclick="calculate()">
+    <input type="button" value="Reset" onclick="resetForm()">
+
+    <p id="firstOutput"></p>
+    <p id="secondOutput"></p>
+    <p id="thirdOutput"></p>
+  </form>
+
+  <a href="reaction.html">Go to the Reaction Timer</a>
+
+  <script src="calc.js"></script>
+</body>
+</html>
