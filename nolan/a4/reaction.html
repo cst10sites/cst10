@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>HTML Assignment 4 App 2</title>
+	<link rel="icon" type="image/png" href="favicon-16x16.png">
+</head>
+<body>
+	<h1>Reaction Timer</h1>
+
+	<p id="timerDisplay"></p>
+	<p id="output"></p>
+	<button onclick="window.location.reload();" style="position: fixed;
+	                                                  bottom: 100px;
+	                                                  left: 110px;
+	                                                  display: inline-block;
+	                                                  padding: 20px 40px;
+	                                                  font-size: 250px;
+	                                                  background-color: #DF8DF2;
+	                                                  color: white;
+	                                                  border: none;
+	                                                  border-radius: 8px;
+	                                                  font-family: sans-serif;">Reset</button>
+
+	<button id="reactButton" onclick="react();" style="position: fixed;
+	                                               bottom: 100px;
+	                                               right: 110px;
+	                                               display: inline-block;
+	                                               padding: 20px 40px;
+	                                               font-size: 250px;
+	                                               background-color: #DF8DF2;
+	                                               color: white;
+	                                               border: none;
+	                                               border-radius: 8px;
+	                                               font-family: sans-serif;">Click?</button>
+
+
+
+	<script>
+		var gameState = "wait";
+		var startTime = 0;
+		var timerId = null;
+		var newColor = "red";
+
+		function react() {
+			var output = document.getElementById("output");
+			var timerDisplay = document.getElementById("timerDisplay");
+
+
+			if (gameState == "wait") {
+				output.textContent = "too early!";
+				gameState = "ended";
+			}
+
+			else if (gameState == "started") {
+				clearInterval(timerId);
+				var reactionTime = ((Date.now() - startTime) / 1000).toFixed(2);
+				timerDisplay.textContent = reactionTime + " s";
+				output.textContent = "Your reaction time: " + reactionTime + " s";
+				gameState = "ended";
+			}
+		}
+
+		function updateBackground() {
+			// DO NOT MODIFY THIS CONDITION
+			if (Math.random() < 0.02 && gameState == "wait") {
+				document.body.style.backgroundColor = newColor;
+				startTime = Date.now();
+				gameState = "started";
+
+				timerId = setInterval(function () {
+					if (gameState == "started") {
+						var now = ((Date.now() - startTime) / 1000).toFixed(2);
+						document.getElementById("timerDisplay").textContent = now + " s";
+					}
+				}, 50);
+			}
+		}
+
+		// DO NOT MODIFY THIS LINE
+		setInterval(updateBackground, 100);
+	</script>
+</body>
+</html>

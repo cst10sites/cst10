@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>HTML Assignment 4 App 1</title>  
+<link rel="stylesheet" href="calc.css">
+<link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+	<h1>Tip Calculator</h1> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsC9aMdt9QREHplMZI9LhQKRp7KYKpmaza3mq4lyL4Ug&s=10" width="50" height="50">
+	<form id="tipForm">
+		<label for="subtotal">Subtotal ($):</label>
+		<input type="text" id="subtotal">
+		<br><br>
+
+		<label for="tip">Tip:</label>
+		<select id="tip">
+			<option value="0">bye (0%)</option>
+			<option value="0.10">thanks (10%)</option>
+				<option value="0.15">thank you (15%)</option>
+				<option value="0.20">THANK YOU (20%)</option>
+				<option value="0.40">THANK YOU MY LORD (40%)</option>
+					<option value="1">MY SAVIOR (100%)</option>
+					<option value="1000000000000">I QUIT THIS JOB (100000000000000%)</option>
+		</select>
+		<br><br>
+
+		<label for="split">Split (number of people):</label>
+		<input type="number" id="split" value="1" min="0">
+		<br><br>
+		<img src="https://thumbs.dreamstime.com/b/group-stick-figure-people-men-standing-waiting-line-queue-row-vector-icon-illustration-set-stickman-crowd-staff-community-219410249.jpg" width="300" height="300">
+		<br><br>
+
+		<input type="button" value="Submit" onclick="calculate()">
+		<input type="button" value="Reset" onclick="resetForm()">
+
+      <a href="reaction.html" style="position: fixed;
+                  bottom: 100px;
+                  right: 110px;
+                  display: inline-block;
+                  padding: 20px 40px;
+                  font-size: 250px;
+                  background-color: #DF8DF2;
+                  color: white;
+                  text-decoration: none;
+                  border-radius: 8px;
+                  font-family: sans-serif;"> Next &gt; </a>
+
+		<p id="firstOutput"></p>
+		<p id="secondOutput"></p>
+		<p id="thirdOutput"></p>
+	</form>
+
+	<script src="calc.js"></script>
+</body>
+</html>
