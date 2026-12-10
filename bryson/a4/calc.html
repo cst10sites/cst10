@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>HTML Assignment 4 App 1</title>
+	<link rel="icon" href="favicon.ico">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="calc.css">
+</head>
+<body>
+	<h1>Tip Calculator</h1>
+
+	<form>
+		<label>Subtotal ($):</label><br>
+		<input type="text" id="subtotal"><br>
+
+		<label>Tip:</label><br>
+		<input type="radio" name="tip" value="0" checked>
+		<label>None (0%)</label><br>
+		<input type="radio" name="tip" value="10">
+		<label>Fair/Bad (10%)</label><br>
+		<input type="radio" name="tip" value="15">
+		<label>Good/Average (15%)</label><br>
+		<input type="radio" name="tip" value="20">
+		<label>Excellent (20%)</label><br>
+
+		<label>Split the bill how many ways?</label><br>
+		<select id="split">
+			<option value="1">1</option>
+			<option value="2">2</option>
+			<option value="3">3</option>
+			<option value="4">4</option>
+			<option value="5">5</option>
+			<option value="6">6</option>
+			<option value="7">7</option>
+			<option value="8">8</option>
+			<option value="9">9</option>
+			<option value="10">10</option>
+		</select>
+		<br>
+
+		<input type="button" value="Submit" onclick="calculate()">
+		<input type="reset" onclick="clearOutput()">
+	</form>
+
+	<p id="firstOutput"></p>
+	<p id="secondOutput"></p>
+	<p id="thirdOutput"></p>
+
+	<p><a href="reaction.html">Reaction Timer</a></p>
+
+	<script src="calc.js"></script>
+</body>
+</html>

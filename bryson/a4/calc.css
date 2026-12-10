@@ -1,0 +1,23 @@
+
+input[type="text"], select {
+	width: 200px;
+	box-sizing: border-box;
+	padding: 5px;
+	margin-top: 5px;
+	margin-bottom: 15px;
+	font-size: 16px;
+}
+
+input[type="radio"] {
+	margin: 8px 5px 8px 0;
+}
+
+input[type="button"], input[type="reset"] {
+	font-size: 16px;
+	padding: 5px 15px;
+	margin-right: 5px;
+}
+
+a {
+	color: black;
+}
