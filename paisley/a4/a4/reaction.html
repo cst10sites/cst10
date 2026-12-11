@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reaction Timer</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <p>
+        <a href="calc.html">Tip Calculator</a>
+    </p>
+
+    <h1>Reaction Timer</h1>
+    <p>Click the button when the screen turns red!</p>
+
+    <button onclick="react()" id="reactBtn">Wait!</button>
+    <button onclick="location.reload()" id="resetBtn">Reset</button>
+
+    <p id="timer">0.000 s</p>
+    <p id="best-time"></p>
+    <p id="output"></p>
+
+    <script src="reaction.js"></script>
+</body>
+</html>
