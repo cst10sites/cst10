@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px 100px;
+    text-align: center;
+    background-color: #e8eeee;
+}
+
+h1 {
+    color: DarkSlateGrey;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+}
+
+input, select, button {
+    padding: 6px;
+    margin: 5px;
+}
+
+button {
+    background-color: DarkSlateGrey;
+    color: white;
+}
+
+input[type="button"], input[type="reset"] {
+    background-color: DarkSlateGrey;
+    color: white;
+}
+
+a {
+    color: DarkSlateGrey;
+}
