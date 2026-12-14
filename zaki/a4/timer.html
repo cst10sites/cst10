@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HTML Assignment 4 App 2</title>
+<!--need to link to style.css-->
+</head>
+<body>
+<h1>Reaction Timer</h1>
+<button onclick="react()" id="buttonID">Click?</button>
+<button id="startButton" onclick="startWatch();">Start</button>
+<button onclick="window.location.reload();">Reset</button>
+<p id="timeDisplay"></p>
+<p id="lapDisplay"></p>
+<!--add a reset button that refreshes the page-->
+<p id="output"></p>
+
+
+<!--need to move this code to reaction.js-->
+<script>
+
+var gameState = "wait"; // "wait", "started", "ended"
+
+function react() {
+	// Need to implement
+	// 1. display game over if the button is pressed too soon
+	// 2. stop the timer if the start has already been started
+	// 3. change gameState to "ended"
+	if (gameState == "wait") {
+		document.getElementById("output").innerHTML = "You lose";
+		gameState = "ended";
+	}
+
+	if (gameState == "started") {
+		// add more code
+
+	}
+
+}
+
+/* This code changes the background color to newColor!
+
+Explanation: updateBackground is called every 0.1 sec by default
+and generates a random decimal number between 0 and 1. If it
+generates a number less than tolerance, it will change
+the background color. The actual time it takes to change color is
+random but by default its average time is
+[interval time in sec] / [probability] = 0.1 / 0.02 = 5 seconds.
+*/
+
+var newColor = "red";
+
+function updateBackground() {
+	// DO NOT MODIFY THIS CONDITION: purpose to change "wait" to "started"
+	if (Math.random() < 0.02 && gameState == "wait") {
+		// Need to implement:
+		// 0. change background color to red (done)
+    	// 1. start the timer
+		// 2. show the timer on the screen; need place in HTML
+		// 3. change gameState to "started"
+		document.body.style.backgroundColor = newColor;
+
+		gameState = "started"; // 3.
+
+
+	}
+
+}
+
+
+// DO NOT MODIFY THIS LINE
+setInterval(updateBackground, 100);
+
+
+
+/// old code from Lesson 7(?) 
+
+var nClicks = 0;
+var startTime = new Date();
+
+function startWatch() {
+	var currentTime = new Date();
+	if (nClicks == 0) {
+		// want: reset startTime when first pressed
+		startTime = new Date();
+		// This code above starts the time!
+		document.getElementById("startButton").innerHTML = "Lap";
+		document.getElementById("lapDisplay").innerHTML = "Lap 0 - 0";
+	}
+	else {
+		var timePassed = (currentTime - startTime) / 1000;
+		var previousLapDisplay = document.getElementById("lapDisplay").innerHTML;
+		document.getElementById("lapDisplay").innerHTML =
+		"Lap " + nClicks + " - " + timePassed +
+		"<br>" + previousLapDisplay
+		// "Lap 0 - 0";
+	}
+}
+
+nClicks = nClicks + 1;
+gameState 
+
+function updateTime() {
+	if (nClicks > 0){
+		var currentTime = new Date();
+		var timePassed = (currentTime - startTime) / 1000;
+		// This code displays the time!
+		document.getElementById("timeDisplay").innerHTML = timePassed;
+	}
+}
+	
+setInterval(updateTime, 100);
+
+</script>
+</body>
+</html>
