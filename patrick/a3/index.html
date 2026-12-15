@@ -1,38 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Error 404</title>
-<link rel="icon" type="image/png" href="favicon.ico">
-<style>
-body {
-    background-color: grey;
-    color: white;
-    margin: 50px;
-    font-family: Verdana;
-}
-
-div {
-	padding: 50px;
-	background-color: black;
-}
-
-p {
-    color: yellow;
-}
-
-</style>
-<body>
-<div>
-<h1>Error 404</h1>
-<p>
-    This assignment has not been uploaded. Upload all the files into this <span id="self"></span> folder and replace the index.html file.
-</p>
-</div>
-<script>
-    var current = window.location.pathname.split("/").filter(Boolean).pop();
-    current = current.charAt(0).toLowerCase() + current.slice(1);
-    document.getElementById("self").innerHTML = current;
-</script>
-</body>
+	<head>
+		<meta charset="UTF-8">
+		<title>Assignment 3</title>
+		<link rel="icon" type="image/x-icon" href="peely.ico">
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	<body>
+		<div>
+			<h1>A basic HTML table</h1>
+			<p align=right>
+				<a class="btn" href="outside.html"> oustide &lt;body&gt; tags</a>
+			</p>
+			<table style="width:98%">
+				<tr style="font-family: arial">
+					<th>TAG</th>
+					<th>DEFINITION</th>
+					<th>EXAMPLES</th>
+				</tr>
+				<tr>
+					<td align="center">&lt;p&gt;...&lt;/p&gt;</td>
+					<td align="center">CREATES A PARAGRAPH</td>
+					<td align="justify" style="text-indent: 40px; font-family: arial; color: red">The food I chose is spaghetti with tomato sauce and ground meat. The reason i chosed it is because it is one of my favourite dishes and it is really easy to make. Because I am lazy.</td>
+				</tr>
+				<tr>
+					<td align="center">&lt;h1&gt;...&lt;h1&gt;</td>
+					<td align="center">CREATES A TITLE</td>
+					<td align="center">
+						<h1 style="font-family: arial; color: red" align="center">Title</h1>
+					</td>
+				</tr>
+				<tr>
+					<td align="center">
+						<P>&lt;img src="link" alt="pic.img"&gt;</P>
+					</td>
+					<td align="center">INSERT A IMAGE</td>
+					<td align="center">
+						<img style="width: 100px;" src="vince.jpg" alt="image">
+					</td>
+				</tr>
+				<tr>
+					<td align="center"> &lt;a href="link.com"&gt; &lt;/a&gt; <P></P>
+					</td>
+					<td align="center">CREATE A HYPERLINK</td>
+					<td align="center">
+						<a target="_blank" href="ouside.html">HYPERLINK</a>
+					</td>
+				</tr>
+				<tr>
+					<td align="center">
+						<p>&lt;ul&gt;</p>
+						<p>&lt;li&gt;...&lt;/li&gt;</p>
+						<p>"</p>
+						<p>&lt;ul&gt;</p>
+					</td>
+					<td align="center">CREATES AN UNORDERED LIST</td>
+					<td align="justify" style="font-family: arial">
+						<ul>
+							<li>12 ounces dried spaghetti noodles</li>
+							<li>1 pound lean ground meat like ground beef, ground turkey, or bulk Italian sausage</li>
+							<li>3 tablespoons extra-virgin olive oil </li>
+							<li>1 cup (130 g) chopped onion</li>
+							<li>3 garlic cloves, minced (1 tablespoon)</li>
+							<li>2 tablespoons tomato paste</li>
+						</ul>
+					</td>
+				</tr>
+				<tr>
+					<td align="center">
+						<p>&lt;ol&gt;</p>
+						<p>&lt;li&gt;...&lt;/li&gt;</p>
+						<p>"</p>
+						<p>&lt;ol&gt;</p>
+					</td>
+					<td align="center">CREATE A NUMBERED LIST</td>
+					<td align="justify" style="font-family: arial">
+						<ol>
+							<li>Heat the oil in a large pot over medium-high heat.</li>
+							<li>Add the meat and cook until browned, about 8 minutes</li>
+							<li>Add the onions and cook, stirring occasionally, until softened, about 5 minutes.</li>
+						</ol>
+					</td>
+				</tr>
+				<tr>
+					<td align="center">
+						<P> &lt;hr&gt; </P>
+					</td>
+					<td align="center">INSERT A HORIZONTAL RULE</td>
+					<td align="justify">
+						<HR>
+					</td>
+				</tr>
+				<tr>
+					<td align="center">
+						<P>&lt;br&gt; </P>
+					</td>
+					<td align="center">INSERT A SINGLE LINE BREAK</td>
+					<td align="center" style="font-family: arial; color: red">221 TRAFALGAR Street <br> VANCOUVER, B.C. <br> CANADA </td>
+				</tr>
+				<tr>
+					<td align="center">
+						<p>&lt;table&gt;</p>
+						<p>&nbsp;&nbsp;&lt;tr&gt;</p>
+						<p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;th&gt;Table Header&lt;/th&gt;</p>
+						<p>&nbsp;&nbsp;&lt;/tr&gt;</p>
+						<p>&nbsp;&nbsp;&lt;tr&gt;</p>
+						<p>&nbsp;&nbsp;&nbsp;&nbsp;&lt;td&gt;table content&lt;td&gt;</p>
+						<p>&nbsp;&nbsp;&lt;/td&gt;</p>
+						<p>&lt;/table&gt;</p>
+					</td>
+					<td align="center">CREATE A TABLE</td>
+					<td align="center">
+						<table style="width:80%">
+							<tr>
+								<th>Column 1 Header</th>
+								<th>Column 2 Header</th>
+							</tr>
+							<tr>
+								<td>Column 1 Content</td>
+								<td>Column 1 Content</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+				<tr>
+					<td align="center">&lt;iframe src="link.com"&gt;&lt;/iframe&gt; </td>
+					<td align="center">ADDS A VIDEO</td>
+					<td align="center">
+						<iframe width="300" src="https://youtube.com/shorts/BmrSAwDfIqw?si=-ucygIoYJXBEDZXK" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+				</tr>
+			</table>
+		</div>
+	</body>
 </html>
